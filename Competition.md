@@ -3,7 +3,9 @@
 * Updated May 16, 2014
 * Version 3.1
 * Sources: HMDB.org National Register, no state level connectivity
-* Pros:
+
+### Pros
+
 * Displays Title, Inscription, Photo (if available), Location, Coordinates, Link to HMDB or NRHP
 * Select data source (filter Markers vs Register)
 * Native map app
@@ -14,7 +16,8 @@
 * Additional crowdsourced photos
 * Nearby markers 
 * Date of installation
-* Cons:
+
+### Cons
 * “Nearby is via HMDB.org, not dynamic
 * Text parser removes spaces
 * HMDB page is not scaled or responsive
