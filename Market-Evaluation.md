@@ -16,7 +16,7 @@ _Pros_:
 * Additional crowdsourced photos  
 * Nearby markers   
 * Date of installation  
-_Cons_:
+_Cons_:  
 * “Nearby is via HMDB.org, not dynamic
 * Text parser removes spaces
 * HMDB page is not scaled or responsive
