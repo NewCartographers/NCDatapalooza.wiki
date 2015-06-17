@@ -1,6 +1,9 @@
 NC Datapalooza
 http://www.ncdatapalooza.com/
 
+Huboard
+https://huboard.com/NewCartographers/NCDatapalooza
+
 ArcGIS -- Getting started with Web AppBuilder
 https://developers.arcgis.com/web-appbuilder/guide/getstarted.htm
 
